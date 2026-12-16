@@ -1,1 +1,5 @@
 d.txt
+<<<<<<< HEAD
+=======
+node_modules/*
+>>>>>>> 05d8f13801f1b07cb698a8223c40a8bc2259b51f
